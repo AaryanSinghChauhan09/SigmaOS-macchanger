@@ -1,17 +1,17 @@
 [component]
 name = "SigmaOS-macchanger"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
 description = "MAC address inspection and spoofing for SigmaOS network interfaces — random locally-administered addresses, permanent restore, dry-run and JSON output"
 upstream = []
 
 [contract]
-provides = ["macchanger","mac-spoofing" "interface-mac"]
+provides = ["macchanger", "mac-spoofing", "interface-mac"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Beta"
+test_evidence = "12 AAA lib tests + 4 CLI integration tests; fmt/clippy clean; e2e-verified with fake ip/ethtool (spoof saves original, permanent restores+consumes state, dry-run no-op)"
+next_milestone = "Randomize-on-boot networkd/networkmanager hook, per-network MAC profiles, IPv6 privacy-token parity"
