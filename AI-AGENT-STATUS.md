@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-macchanger
 - **Description:** MAC address inspection and spoofing for SigmaOS network interfaces — random locally-administered addresses, permanent restore, dry-run and JSON output
-- **Implementation:** Rust — 3 source file(s), ~1131 LOC
+- **Implementation:** Rust — 3 source file(s), ~1131 LOC + 2 shell script(s), ~212 LOC
 - **Language:** rust · **Maturity:** Beta
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** chore: regenerate maintenance skills from live repo state (2026-12-25)
+- **Last commit:** docs(wiki): add _Sidebar.md navigation generated from wiki pages (2027-01-01)
 - **Working tree:** clean
 
 ## Connection status
@@ -19,7 +19,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-macchanger.git
 - **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
-- **Interconnect:** **MISSING** `tools-sigmaos.sh`
+- **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** macchanger, mac-spoofing, interface-mac
 - **Depends on:** —
 
