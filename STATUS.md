@@ -19,3 +19,16 @@
 - Read `.agents/skills/sigmaos-macchanger-maintenance/SKILL.md` before making changes.
 - **Comparable Open-Source OS Benchmarks:** NetworkManager, systemd-networkd, iproute2, OpenBSD pf, WireGuard, Redox scheme IPC, D-Bus.
 - Follow SigmaOS engineering standards: no stubs, SigmaOS identity only, single `main` branch, zero hardcoded secrets, AAA + FIRST tests.
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `Beta`
+- **Next milestone:** Randomize-on-boot networkd/networkmanager hook, per-network MAC profiles, IPv6 privacy-token parity
+- **Test evidence:** 12 AAA lib tests + 4 CLI integration tests; fmt/clippy clean; e2e-verified with fake ip/ethtool (spoof saves original, permanent restores+consumes state, dry-run no-op)
+- Declared next milestone: Randomize-on-boot networkd/networkmanager hook, per-network MAC profiles, IPv6 privacy-token parity
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
