@@ -1,6 +1,7 @@
 ## SigmaOS-macchanger
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-macchanger — Development Plan
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-macchanger — Regression Matrix
 - [SIGMAOS-MACCHANGER_Wiki](SIGMAOS-MACCHANGER_Wiki.md) — SigmaOS-SigmaOS-macchanger Component Wiki
 
